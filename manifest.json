@@ -1,0 +1,12 @@
+{
+  "name": "MOSER Manager",
+  "short_name": "MOSER",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#303947",
+  "theme_color": "#303947",
+  "dir": "rtl",
+  "lang": "ar",
+  "orientation": "any"
+}
